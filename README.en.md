@@ -1,34 +1,19 @@
 # JD Store
 
+[繁體中文](README.md) | [English](README.en.md)
+
 A Ruby on Rails e-commerce application featuring a shopping cart system, order management system, and admin dashboard.
+
+This was my first independently developed full-stack project, built from the ground up.
 
 ---
 
 ## Live Demo
 
-https://www.jdstoreapp.com/
+Currently unavailable.
 
----
+Please refer to the [Demo Video](https://www.youtube.com/watch?v=wQBasrAbekg) for a complete walkthrough of the user and admin workflows, from shopping to order management.
 
-## Demo Video
-
-https://www.youtube.com/watch?v=wQBasrAbekg
-
-Shows full user and admin workflow from shopping to order management.
-
----
-
-### Test Accounts
-
-**User**
-Email: `user_demo@jdstoreapp.com`
-Password: demo123
-
-**Admin**
-Email: `admin_demo@jdstoreapp.com`
-Password: demo123
-
-> This project is a portfolio demonstration and is not intended for production use.
 
 ---
 
@@ -132,6 +117,8 @@ Password: demo123
 ---
 
 ## Installation (Local Setup)
+
+**Note:** This project was originally developed on macOS. Windows compatibility has not been verified.
 
 ```bash
 git clone https://github.com/tsuyunoha/jdstore20260507.git
