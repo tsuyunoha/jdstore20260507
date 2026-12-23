@@ -154,3 +154,4 @@ Rails 版本：8.1.3
 ## 聯絡資訊
 
 - GitHub：https://github.com/tsuyunoha
+- Email：tsuyunoha.x@gmail.com

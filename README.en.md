@@ -146,3 +146,4 @@ Database:
 
 ## Contact
 - GitHub: https://github.com/tsuyunoha
+- Email: tsuyunoha.x@gmail.com

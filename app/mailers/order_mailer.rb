@@ -15,7 +15,7 @@ class OrderMailer < ApplicationMailer
     @product_lists = @order.product_lists
 
     mail(
-      to: ENV.fetch("ADMIN_EMAIL", "admin@example.com"),
+      to: ENV.fetch("ADMIN_EMAIL", "tsuyunoha.x@gmail.com"),
       subject: t("order_mailer.apply_cancel.subject",
                         email: order.user.email,
                         token: order.token)
