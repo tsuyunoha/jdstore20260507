@@ -12,7 +12,7 @@ This was my first independently developed full-stack project, built from the gro
 
 Currently unavailable.
 
-Please refer to the [Demo Video](https://www.youtube.com/watch?v=a9geKzK6Bb4) for a complete walkthrough of the user and admin workflows, from shopping to order management.
+Please refer to the [Demo Video](https://www.youtube.com/watch?v=yETrp8010K4) for a complete walkthrough of the user and admin workflows, from shopping to order management.
 
 
 ---

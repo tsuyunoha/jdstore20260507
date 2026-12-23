@@ -12,7 +12,7 @@
 
 目前已停止服務。
 
-請參考 [YouTube 操作影片](https://www.youtube.com/watch?v=a9geKzK6Bb4)，了解完整的使用者購物流程與管理員訂單管理功能。
+請參考 [YouTube 操作影片](https://www.youtube.com/watch?v=yETrp8010K4)，了解完整的使用者購物流程與管理員訂單管理功能。
 
 ---
 
